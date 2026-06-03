@@ -166,7 +166,7 @@ section {
 
 .hero-cta {
   display: flex;
-  gap: 1.5rem;
+  gap: 2.5rem;
   animation: fadeInUp 1s ease-out 0.8s both;
 }
 
@@ -179,11 +179,51 @@ section {
   font-size: 0.9rem;
 }
 
+/* Primary button style */
 .btn-primary {
   background-color: transparent;
   color: var(--accent);
   border: 1px solid var(--accent);
 }
+
+/* Circular button style */
+.btn-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 200px;
+  height: 3rem;
+  padding: 0;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+  line-height: 1;
+  background-color: var(--bg-color-alt);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.btn-circle:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* Primary circular button */
+.btn-primary.btn-circle {
+  background-color: transparent;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+}
+
+/* Secondary circular button */
+.btn-secondary.btn-circle {
+  background-color: var(--bg-color-alt);
+  color: var(--text-primary);
+  border: 1px solid var(--text-secondary);
+}
+
+
+
 
 .btn-primary:hover {
   background-color: var(--accent-transparent);
@@ -311,27 +351,40 @@ section {
 .contact-links {
   display: flex;
   justify-content: center;
-  gap: 2rem;
+  gap: 2.5rem;
   flex-wrap: wrap;
 }
 
 .contact-card {
   background-color: var(--bg-color-alt);
-  padding: 1.5rem 2rem;
-  border-radius: 8px;
-  display: flex;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2.5rem;
+  display: inline-flex;
   align-items: center;
-  gap: 1rem;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  line-height: 1;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
   border: 1px solid transparent;
 }
 
 .contact-card:hover {
   border-color: var(--accent);
-  transform: translateY(-3px);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
 .contact-icon {
   font-size: 1.5rem;
+}
+
+/* Ensure imported icons (e.g., GitHub logo) fit the button size */
+.contact-card img {
+  width: 1.5rem;
+  height: 1.5rem;
+  object-fit: contain;
 }
 
 /* ==================== FOOTER ==================== */

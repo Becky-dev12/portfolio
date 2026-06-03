@@ -40,8 +40,8 @@ const Hero = () => {
           <h2 className="hero-title animate-slide-up-delay-1" style={{ fontSize: 'clamp(20px, 4vw, 30px)' }}>Computer Science Student at Bahir Dar University | Full Stack Web Developer</h2>
 
           <div className="hero-cta animate-slide-up-delay-2">
-            <a href="#projects" className="btn btn-primary btn-animated">View Projects</a>
-            <a href="/CV.jpg" download className="btn btn-secondary btn-animated">Download CV</a>
+            <a href="#projects" className="btn btn-primary btn-circle btn-animated"><span className="icon">🚀</span>View Projects</a>
+            <a href={`${import.meta.env.BASE_URL}CV.jpg`} download="Bereket_Teferi_CV.jpg" className="btn btn-secondary btn-circle btn-animated"><span className="icon">📄</span>Download CV</a>
           </div>
         </div>
       </div>
