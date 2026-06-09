@@ -328,6 +328,21 @@ section {
   font-family: monospace;
 }
 
+/* Ensure button-style project cards inherit the same font and text styling */
+.project-card--button {
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+  display: block;
+}
+
+.project-card--button:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
 /* ==================== CONTACT SECTION ==================== */
 .contact-section {
   text-align: center;
